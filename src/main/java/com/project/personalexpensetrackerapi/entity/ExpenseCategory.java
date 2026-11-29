@@ -1,4 +1,12 @@
 package com.project.personalexpensetrackerapi.entity;
 
-public class ExpenseCategory {
+public enum ExpenseCategory {
+    FOOD,
+    TRANSPORTATION,
+    BILLS,
+    SHOPPING,
+    ENTERTAINMENT,
+    HEALTHCARE,
+    EDUCATION,
+    OTHERS
 }
