@@ -32,6 +32,8 @@ public class Expense {
 
     @PrePersist
     public void prePersist() {
-        this.date = LocalDate.now();
+        if (this.date == null) {
+            this.date = LocalDate.now();
+        }
     }
 }

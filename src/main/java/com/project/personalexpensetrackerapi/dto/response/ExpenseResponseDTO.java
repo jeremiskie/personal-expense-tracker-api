@@ -7,10 +7,8 @@ import java.math.BigDecimal;
 import java.time.LocalDate;
 
 @Data
-@NoArgsConstructor
 @AllArgsConstructor
-@Builder
-public class ExpenseResponse {
+public class ExpenseResponseDTO {
     private Long id;
     private BigDecimal amount;
     private String description;
